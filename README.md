@@ -15,6 +15,6 @@
     Let’s connect and discuss development, scaling, or any exciting project you're working on! 🚀 
   </li>
   <li>
-    📫 Reach me at: <a href="mailto:tedbrian425@gmail.com">mairurat@gmail.com</a>
+    📫 Reach me at: <a href="mailto:tedbrian425@gmail.com">tedbrian425@gmail.com</a>
   </li>
 </ul>
